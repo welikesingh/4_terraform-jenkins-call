@@ -81,8 +81,8 @@ key_name      = "Test_Key" # without .pem
 Check the SMTP settings under Manage Jenkins → System → Extended E-mail Notification.
 --create account and configure with below detail into jenkins
 https://mailtrap.io/home
-User:     11dfc0af2278c6
-Password: 91e0d678724484
+User:     
+Password: 
 Port:     587
 Type: SMTP/TCP
 
